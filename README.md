@@ -1,50 +1,134 @@
-# Welcome to your Expo app 👋
+# 🚚 Logistics App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Aplicativo mobile desenvolvido com React Native (Expo) para gestão logística, rastreamento de entregas e controle operacional.
 
-## Get started
+---
 
-1. Install dependencies
+## 🚀 Tecnologias
 
-   ```bash
-   npm install
-   ```
+* React Native
+* Expo
+* TypeScript
+* Expo Router (file-based routing)
 
-2. Start the app
+---
 
-   ```bash
-   npx expo start
-   ```
+## 📱 Sobre o projeto
 
-In the output, you'll find options to open the app in a
+O **Logistics App** é uma aplicação mobile focada em otimizar processos logísticos, permitindo o controle de entregas, rastreamento e gestão de operações em tempo real.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+---
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## 🎯 Funcionalidades (MVP)
 
-## Get a fresh project
+* 📦 Cadastro de entregas
+* 🚚 Rastreamento de pedidos
+* 📍 Geolocalização (em desenvolvimento)
+* 📊 Dashboard operacional
+* ⏱️ Controle de status (pendente, em rota, entregue)
 
-When you're ready, run:
+---
+
+## 🏗️ Estrutura do projeto
 
 ```bash
-npm run reset-project
+app/
+ ├── (tabs)/
+ │    ├── index.tsx       # Dashboard
+ │
+ ├── (auth)/              # Autenticação
+ │    ├── login.tsx
+ │
+ ├── _layout.tsx          # Rotas
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-## Learn more
+## ⚙️ Como rodar o projeto
 
-To learn more about developing your project with Expo, look at the following resources:
+### Pré-requisitos
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+* Node.js (>= 18)
+* npm ou yarn
 
-## Join the community
+---
 
-Join our community of developers creating universal apps.
+### 🔧 Instalação
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+```bash
+git clone https://github.com/seu-usuario/logistics-app.git
+cd logistics-app
+npm install
+```
+
+---
+
+### ▶️ Rodando o projeto
+
+```bash
+npm start
+```
+
+---
+
+### 📱 Executar no celular
+
+1. Instale o app Expo Go
+2. Escaneie o QR code exibido no terminal
+
+---
+
+### 💻 Executar no navegador
+
+Pressione:
+
+```bash
+w
+```
+
+Ou acesse:
+
+```
+http://localhost:8081
+```
+
+---
+
+## 🧠 Roadmap
+
+* [ ] Autenticação com JWT
+* [ ] Integração com API Laravel
+* [ ] Cadastro de entregas
+* [ ] Tracking em tempo real
+* [ ] Notificações push
+* [ ] Painel web administrativo
+
+---
+
+## 🔐 Backend
+
+API em Laravel com:
+
+* Clean Architecture
+* Repository Pattern
+* JWT Authentication
+* Integração com serviços de rastreamento
+
+---
+
+## 💡 Objetivo
+
+Transformar o projeto em um SaaS logístico para pequenas e médias empresas.
+
+---
+
+## 👨‍💻 Autor
+
+Ricardo Moreira
+Full Stack Developer (Laravel | React | DevOps)
+
+---
+
+## 📄 Licença
+
+MIT
